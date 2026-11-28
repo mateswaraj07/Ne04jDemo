@@ -63,10 +63,10 @@ if __name__ == "__main__":
         # Test connection
         db.test_connection()
         
-        # # Create a person
-        # print("\nCreating person...")
-        # result = db.create_person("John", 30)
-        # print(f"Created: {result}")
+        # Create a person
+        print("\nCreating person...")
+        result = db.create_person("John", 30)
+        print(f"Created: {result}")
         
         # # Read person
         # print("\nReading person...")
