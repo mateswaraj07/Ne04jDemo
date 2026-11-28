@@ -73,10 +73,10 @@ if __name__ == "__main__":
         result = db.get_person("John")
         print(f"Found: {result}")
         
-        # # Update person
-        # print("\nUpdating person...")
-        # result = db.update_person_age("John", 31)
-        # print(f"Updated: {result}")
+        # Update person
+        print("\nUpdating person...")
+        result = db.update_person_age("John", 31)
+        print(f"Updated: {result}")
         
         # # Delete person
         # print("\nDeleting person...")
