@@ -78,10 +78,10 @@ if __name__ == "__main__":
         result = db.update_person_age("John", 31)
         print(f"Updated: {result}")
         
-        # # Delete person
-        # print("\nDeleting person...")
-        # result = db.delete_person("John")
-        # print(result)
+        # Delete person
+        print("\nDeleting person...")
+        result = db.delete_person("John")
+        print(result)
         
     finally:
         # Close the connection
